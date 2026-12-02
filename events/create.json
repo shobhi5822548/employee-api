@@ -1,0 +1,8 @@
+{
+  "requestContext": {
+    "http": {
+      "method": "POST"
+    }
+  },
+  "body": "{\"id\":\"101\",\"name\":\"Shoban\",\"role\":\"Lead Software Engineer\"}"
+}
